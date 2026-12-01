@@ -137,6 +137,12 @@
   - Tags: dark-web
   - Free: true
 
+- **Dark Radar** - https://investigation.darkradar.com/investigate
+  - Description: Infostealer leak search with a free API
+  - Category: dark-web
+  - Tags: dark-web
+  - Free: true
+
 - **DeepSearch** - http://xjypo5vzgmo7jca6b322dnqbsdnp3amd24ybx26x5nxbusccjkm4pwid.onion.pet/
   - Description: No description
   - Category: dark-web
