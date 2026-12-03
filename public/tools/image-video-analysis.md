@@ -34,6 +34,12 @@
   - Tags: reverse-search, yandex, image
   - Free: true
 
+- **Yandex Reverse Image Search API** - https://apify.com/johnvc/yandex-reverse-image-search
+  - Description: Runs Yandex reverse image searches from a public image URL and returns pages where the image appears, visually similar images, other sizes, image tags and matching products as JSON (paid, runs on Apify)
+  - Category: image-video
+  - Tags: reverse-search, yandex, image, verification
+  - Free: false
+
 - **Bing Visual Search** - https://www.bing.com/visualsearch
   - Description: Microsoft's visual search engine
   - Category: image-video
