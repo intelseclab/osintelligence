@@ -536,3 +536,9 @@
   - Category: domain-network-analysis
     - Tags: search-engine, domains, osint
       - Free: true        
+
+- **NetAPI Domain Datasets** - https://netapi.com/datasets-all-domains/
+  - Description: Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours
+  - Category: domain-network-analysis
+  - Tags: domains, dns, whois, newly-registered-domains, deleted-domains, datasets
+  - Free: false
