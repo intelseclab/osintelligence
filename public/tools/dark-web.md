@@ -143,6 +143,12 @@
   - Tags: dark-web
   - Free: true
 
+- **VantaPrism** - https://vantaprism.io/threat-report
+  - Description: Infostealer exposure scan with a free API
+  - Category: dark-web
+  - Tags: dark-web
+  - Free: true
+
 - **DeepSearch** - http://xjypo5vzgmo7jca6b322dnqbsdnp3amd24ybx26x5nxbusccjkm4pwid.onion.pet/
   - Description: No description
   - Category: dark-web
