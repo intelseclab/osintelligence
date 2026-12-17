@@ -1554,3 +1554,9 @@
   - Category: social-media-intelligence
   - Tags: socmint, osint, python, gui, community
   - Free: true
+
+- **igtrackr** - https://igtrackr.com
+  - Description: Analytics for public Instagram accounts: recent follows, follower history, engagement rate and posting times. Needs a free igtrackr account (1 profile analysis a day); paid plans add daily tracking and exports.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, instagram, analytics
+  - Free: true
