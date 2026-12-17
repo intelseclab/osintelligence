@@ -542,3 +542,9 @@
   - Category: domain-network-analysis
   - Tags: domains, dns, whois, newly-registered-domains, deleted-domains, datasets
   - Free: false
+
+- **MaxGrowth AI Crawler Checker** - https://maxgrowth.ai/en/research/ai-crawler-checker.html
+  - Description: Free, no-signup domain surface auditor that inspects robots.txt directives across 22 AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, etc.) and checks /llms.txt availability, paired with a companion MIT Python CLI.
+  - Category: domain-network-analysis
+  - Tags: domains, robots-txt, ai-crawlers, llms-txt, web-recon
+  - Free: true
