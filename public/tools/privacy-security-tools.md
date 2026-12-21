@@ -28,6 +28,12 @@
   - Tags: search, privacy, no-tracking
   - Free: true
 
+- **Fuck Data Brokers** - https://databrokers.dev/
+  - Description: Free, MIT-licensed local Python tool that prepares and optionally sends data-broker opt-out and deletion requests through the user's own mailbox; it does not search broker sites or prove deletion
+  - Category: privacy-security
+  - Tags: data-brokers, opt-out, deletion, privacy, local
+  - Free: true
+
 - **Kasm** - https://kasmweb.com/
   - Description: Disposable Secure Browser or Desktop
   - Category: privacy-security-tools
