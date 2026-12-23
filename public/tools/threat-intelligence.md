@@ -339,3 +339,9 @@
   - Category: threat-intelligence
   - Tags: url-scanner, phishing, malware, threat-intelligence, osint
   - Free: true
+
+- **Scanify** - https://scanify.to
+  - Description: Checks a link for phishing and malware by following its redirects, looking up the domain age and certificate, and taking a screenshot in an isolated browser. Also scans uploaded files. One free scan a day without an account.
+  - Category: threat-intelligence
+  - Tags: url-scanner, phishing, malware, file-scanner
+  - Free: true
