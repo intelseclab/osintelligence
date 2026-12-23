@@ -803,10 +803,10 @@
   - Tags: social-media-intelligence
   - Free: true
 
-- **Proxycurl** - https://nubela.co/proxycurl/
-  - Description: No description
+- **PeopleSearch.im LinkedIn Profile Lookup** - https://peoplesearch.im/tools/linkedin-profile-lookup
+  - Description: Shows the name, title, company and location behind a LinkedIn profile URL without an account. The full work history and work email cost credits.
   - Category: social-media-intelligence
-  - Tags: social-media-intelligence
+  - Tags: linkedin, profile-lookup, people-search
   - Free: true
 
 - **nqntnqnqmb** - https://pypi.org/project/nqntnqnqmb/
