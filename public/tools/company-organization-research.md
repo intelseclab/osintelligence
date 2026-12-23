@@ -57,3 +57,9 @@
   - Category: company-research
   - Tags: marketing, email, brands, competitive-research
   - Free: true
+
+- **Plainprobe Company Enrichment by Domain** - https://apify.com/plainprobe/company-enrichment-by-domain
+  - Description: Identifies the company behind a website from its legal notice, then checks the name and number in official sources (EU VIES, GLEIF, national registries), with the source of each fact, as JSON. Paid per company on Apify.
+  - Category: company-research
+  - Tags: companies, domains, registries, vat, due-diligence
+  - Free: false
