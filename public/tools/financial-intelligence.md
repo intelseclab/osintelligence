@@ -34,6 +34,12 @@
   - Tags: cryptocurrency, bitcoin, blockchain-analysis
   - Free: true
 
+- **Nanexplorer** - https://nanexplorer.com
+  - Description: Look up Nano (XNO) accounts, blocks and transaction history on the Nano block lattice
+  - Category: financial-intelligence
+  - Tags: cryptocurrency, nano, blockchain-analysis
+  - Free: true
+
 - **Chainalysis** - https://www.chainalysis.com
   - Description: Blockchain analysis platform for compliance and investigation
   - Category: finance-intelligence
