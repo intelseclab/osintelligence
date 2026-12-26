@@ -1560,3 +1560,9 @@
   - Category: social-media-intelligence
   - Tags: social-media-intelligence, instagram, analytics
   - Free: true
+
+- **TikExporter** - https://tikexporter.com
+  - Description: No-login web viewer for public TikTok profiles, videos, comments, stories, and reposts, plus structured exports for public comment threads (CSV, Excel XLSX with text-locked 19-digit IDs, JSON) and spoken transcripts (TXT, SRT, VTT, Markdown). Free viewing and basic exports without an account; paid plans expand high-volume export limits.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, tiktok, comments, transcript, viewer
+  - Free: true
