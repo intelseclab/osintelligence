@@ -1013,6 +1013,12 @@
   - Tags: social-media-intelligence, instagram, viewer, no-login
   - Free: true
 
+- **StoryLurk Instagram Post Viewer** - https://storylurk.com/instagram-post-viewer/
+  - Description: Displays recent posts from a public Instagram username without an Instagram login. Readers can review captions, publication dates and individual slides in carousel posts.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, instagram, viewer, no-login
+  - Free: true
+
 - **Find Instagram User ID** - https://codeofaninja.com/tools/find-instagram-user-id/
   - Description: No description
   - Category: social-media-intelligence
