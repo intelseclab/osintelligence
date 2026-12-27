@@ -1572,3 +1572,9 @@
   - Category: social-media-intelligence
   - Tags: social-media-intelligence, tiktok, comments, transcript, viewer
   - Free: true
+
+- **iFollowTracker** - https://www.ifollowtracker.com/
+  - Description: Shows recent follows and latest followers of public Instagram accounts without an Instagram login. Free preview; full lookups require a membership.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, instagram, followers, monitoring
+  - Free: true
