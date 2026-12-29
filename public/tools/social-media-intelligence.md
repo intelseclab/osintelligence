@@ -1301,6 +1301,12 @@
   - Tags: social-media-intelligence
   - Free: true
 
+- **SteamVaults Profile Trust Check** - https://steamvaults.org/tools/steam-profile-trust-check
+  - Description: Takes a SteamID64, Steam profile link or trade link and shows public Steam Web API data: ban flags, account creation date, level, privacy, game count and friend count. It also looks the ID up in SteamRep's archived 2024 list of banned and caution profiles, which has no entries after 2024.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, steam, profile, bans, no-login
+  - Free: true
+
 - **Clubhouse Database** - https://clubhousedb.com/
   - Description: No description
   - Category: social-media-intelligence
