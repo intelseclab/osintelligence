@@ -207,3 +207,9 @@
   - Category: email
   - Tags: email, phone, enrichment, verification, api
   - Free: false
+
+- **Secably** - https://secably.com/
+  - Description: The free EML Analyzer reads email headers and message files locally in the browser. It shows the delivery route and reported SPF, DKIM and DMARC results.
+  - Category: email
+  - Tags: email-headers, spf, dkim, dmarc
+  - Free: true
