@@ -1584,3 +1584,9 @@
   - Category: social-media-intelligence
   - Tags: social-media-intelligence, instagram, followers, monitoring
   - Free: true
+
+- **Threads Profile Viewer** - https://scrapingrabbit.com/free-tools/threads-profile-viewer
+  - Description: Shows a public Threads profile with its bio, links, exact follower count and the latest 15 to 20 posts with their dates and engagement counts, without an account. Posts can be saved as CSV.
+  - Category: social-media-intelligence
+  - Tags: social-media-intelligence, threads, profile, csv
+  - Free: true
